@@ -2,7 +2,7 @@
   <img src="./assets/banner.gif" alt="Hi, I'm Ngọc Toàn 👋 | 3rd-Year IT Student 💻 | Backend Dev & Future DevOps 🚀" />
 </p>
 
-**3rd-Year IT Student | Java Backend Developer & Aspiring DevOps Engineer**
+**3rd-Year IT Student at the University of Transport and Communications – Campus in Ho Chi Minh City (UTC2) | Java Backend Developer & Aspiring DevOps Engineer**
 
 I build reliable backend services with the Java Spring ecosystem, alongside practical web and desktop applications.
 
