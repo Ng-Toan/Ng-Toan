@@ -27,10 +27,10 @@ I build reliable backend services with the Java Spring ecosystem, alongside prac
       <td><strong>Languages</strong></td>
       <td>
         <img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img alt="C#" src="https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz1odHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyB2aWV3Qm94PTAgMCAyNCAyNCBmaWxsPSNmZmY%2BPHBhdGggZD1NMTIgMUwyMS41IDYuNVYxNy41TDEyIDIzTDIuNSAxNy41VjYuNUwxMiAxTTExLjYgN0M4LjggNyA2LjYgOS4yIDYuNiAxMkM2LjYgMTQuOCA4LjggMTcgMTEuNiAxN0MxMy40IDE3IDE1IDE2LjEgMTUuOSAxNC42TDEzLjcgMTMuM0MxMy4zIDE0LjEgMTIuNSAxNC41IDExLjYgMTQuNUMxMC4yIDE0LjUgOS4xIDEzLjQgOS4xIDEyQzkuMSAxMC42IDEwLjIgOS41IDExLjYgOS41QzEyLjUgOS41IDEzLjMgMTAgMTMuNyAxMC43TDE1LjkgOS40QzE1IDcuOSAxMy40IDcgMTEuNiA3TTE3IDEwLjVWMTEuNUgxNlYxMi41SDE3VjEzLjVIMThWMTIuNUgxOVYxMS41SDE4VjEwLjVIMTdNMjAgMTAuNVYxMS41SDE5LjNWMTIuNUgyMFYxMy41SDIxVjEyLjVIMjEuN1YxMS41SDIxVjEwLjVIMjBaLz48L3N2Zz4%3D" />
+        <img alt="C#" src="https://custom-icon-badges.demolab.com/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
         <img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
         <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img alt="SQL" src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz1odHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyB2aWV3Qm94PTAgMCAyNCAyNCBmaWxsPSNmZmY%2BPHBhdGggZD1NMTIgM0M3LjU4IDMgNCA0Ljc5IDQgN1YxN0M0IDE5LjIxIDcuNTggMjEgMTIgMjFTMjAgMTkuMjEgMjAgMTdWN0MyMCA0Ljc5IDE2LjQyIDMgMTIgM00xMiA1QzE1Ljg3IDUgMTggNi41IDE4IDdTMTUuODcgOSAxMiA5IDYgNy41IDYgNyA4LjEzIDUgMTIgNU0xOCAxN0MxOCAxNy41IDE1Ljg3IDE5IDEyIDE5UzYgMTcuNSA2IDE3VjE0Ljc3QzcuNjEgMTUuNTUgOS43MiAxNiAxMiAxNlMxNi4zOSAxNS41NSAxOCAxNC43N1YxN00xOCAxMkMxOCAxMi41IDE1Ljg3IDE0IDEyIDE0UzYgMTIuNSA2IDEyVjkuNzdDNy42MSAxMC41NSA5LjcyIDExIDEyIDExUzE2LjM5IDEwLjU1IDE4IDkuNzdWMTJaLz48L3N2Zz4%3D" />
+        <img alt="SQL" src="https://custom-icon-badges.demolab.com/badge/-SQL-4479A1?style=flat-square&logo=database&logoColor=white" />
       </td>
     </tr>
     <tr>
@@ -50,14 +50,14 @@ I build reliable backend services with the Java Spring ecosystem, alongside prac
         <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white" />
         <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
         <img alt=".NET" src="https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-        <img alt="WinForms" src="https://img.shields.io/badge/-WinForms-512BD4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz1odHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyB2aWV3Qm94PTAgMCAyNCAyNCBmaWxsPSNmZmY%2BPHBhdGggZD1NMyAzSDIxVjIxSDNWM001IDdWMTlIMTlWN0g1TTcgOUgxN1YxM0g3VjlaLz48L3N2Zz4%3D" />
-        <img alt="WPF" src="https://img.shields.io/badge/-WPF-512BD4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz1odHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyB2aWV3Qm94PTAgMCAyNCAyNCBmaWxsPSNmZmY%2BPHBhdGggZD1NMyAzSDIxVjIxSDNWM001IDdWMTlIMTlWN0g1TTcgOUgxN1YxM0g3VjlaLz48L3N2Zz4%3D" />
+        <img alt="WinForms" src="https://img.shields.io/badge/-WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img alt="WPF" src="https://img.shields.io/badge/-WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
       </td>
     </tr>
     <tr>
       <td><strong>Databases</strong></td>
       <td>
-        <img alt="Microsoft SQL Server" src="https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz1odHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyB2aWV3Qm94PTAgMCAyNCAyNCBmaWxsPSNmZmY%2BPHBhdGggZD1NMTIgM0M3LjU4IDMgNCA0Ljc5IDQgN1YxN0M0IDE5LjIxIDcuNTggMjEgMTIgMjFTMjAgMTkuMjEgMjAgMTdWN0MyMCA0Ljc5IDE2LjQyIDMgMTIgM00xMiA1QzE1Ljg3IDUgMTggNi41IDE4IDdTMTUuODcgOSAxMiA5IDYgNy41IDYgNyA4LjEzIDUgMTIgNU0xOCAxN0MxOCAxNy41IDE1Ljg3IDE5IDEyIDE5UzYgMTcuNSA2IDE3VjE0Ljc3QzcuNjEgMTUuNTUgOS43MiAxNiAxMiAxNlMxNi4zOSAxNS41NSAxOCAxNC43N1YxN00xOCAxMkMxOCAxMi41IDE1Ljg3IDE0IDEyIDE0UzYgMTIuNSA2IDEyVjkuNzdDNy42MSAxMC41NSA5LjcyIDExIDEyIDExUzE2LjM5IDEwLjU1IDE4IDkuNzdWMTJaLz48L3N2Zz4%3D" />
+        <img alt="Microsoft SQL Server" src="https://custom-icon-badges.demolab.com/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white" />
         <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
         <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       </td>
@@ -71,7 +71,7 @@ I build reliable backend services with the Java Spring ecosystem, alongside prac
         <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
         <img alt="Ubuntu" src="https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
         <img alt="Postman" src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-        <img alt="VS Code" src="https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz1odHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyB2aWV3Qm94PTAgMCAyNCAyNCBmaWxsPSNmZmY%2BPHBhdGggZD1NMTcuNSAyTDggMTAuNkwzLjYgNy4yTDIgOC40TDYgMTJMMiAxNS42TDMuNiAxNi44TDggMTMuNEwxNy41IDIyTDIyIDE5LjhWNC4yTDE3LjUgMk0xNy41IDcuNFYxNi42TDExLjQgMTJMMTcuNSA3LjRaLz48L3N2Zz4%3D" />
+        <img alt="VS Code" src="https://custom-icon-badges.demolab.com/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
       </td>
     </tr>
   </tbody>
